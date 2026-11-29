@@ -66,10 +66,6 @@
   <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=sutchan&hide_border=true" alt="GitHub Streak" />
 </a>
 
-<a href="https://github.com/sutchan?tab=activity">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sutchan&hide_border=true&area=true" alt="Contribution Activity" />
-</a>
-
 </div>
 
 ---

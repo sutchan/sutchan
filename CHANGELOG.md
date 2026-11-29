@@ -20,6 +20,7 @@
 - Bio 由旧值 `a designer.` 更新为 `Developer focused on web apps, WordPress tooling and practical utilities.`。
 - 确认 `sutchan/sutchan` 为 Public，Profile README 与 4 张动态统计卡片在主页正常渲染。
 - Stats 排版优化：卡片整体居中；统计卡与语言卡等高并排（统一宽度 380、高度 180）；连续提交卡独立一行；贡献活动图通栏展示。
+- 移除不可用的 Contribution Activity 第三方折线图（公开实例超时不可达，浏览器内 fetch 失败）；贡献活跃度以 GitHub 主页原生贡献热力图为准，避免破图。
 
 ### Changed
 - 定位措辞由"全栈 / 前端开发"调整为更中性的"开发者，专注 Web 应用、WordPress 生态与实用工具集"。
