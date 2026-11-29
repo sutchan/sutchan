@@ -9,10 +9,12 @@
 
 ## 待办
 
-- [ ] 完善个人资料字段：Bio 定位、博客 / 网站链接、社交账号（按需）。
-- [ ] 公开代表作仓库补全 topics 与 README（待 REST 接口恢复后回填受限仓库）。
-- [ ] 评估公开原创仓库的开源许可证（MIT / Apache-2.0 / GPL 等），人工确认后再添加。
+- [ ] 完善个人资料字段：Bio 定位、博客 / 网站链接、社交账号（按需，需在 GitHub 网页端手动设置；当前 token 无 `user` 授权，API 返回 404）。
+- [ ] 评估公开原创仓库的开源许可证（MIT / Apache-2.0 / GPL 等），人工确认后再添加；不默认套 MIT。
 
 ## 已暂停 / 阻塞
 
-- [ ] REST 元数据接口对部分仓库间歇性 403（匿名限流），topics / 描述回填待接口恢复后重跑。
+- [ ] REST 元数据写入对部分旧仓库返回 401/403（GitHub 侧间歇性限制，git 读写通道正常、认证额度充足）。待接口恢复后回填 topics / 描述：
+  - **非空仓库（仅缺 topics）**：VeloForm、AeroInfo、Jingyu、PuzzleBox、StockPro、RaceSnap、PrimeReside、Douyin_tool、SysCleaner、WinLink。
+  - **空仓库（0 提交，需先初始化内容）**：LexiQuest、China、ewuse、LaughterBox、Tanox、Wujingfu-MiniApp、flight-parse、OBS_Realtime_Clock、GitHub_Chinese、LLM-API-Sentinel、Router-Spec。
+  - **Fork 仓库（跟随上游，未覆写）**：MyNews、daizhigev20、anthropics-skills、everything-claude-code、bililive-go、v2-ui。
