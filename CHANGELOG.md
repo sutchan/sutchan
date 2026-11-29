@@ -16,6 +16,10 @@
 ### Removed
 - 移除顶部静态数值徽章（仓库 / Star / 年份），改为纯动态统计卡片，避免数字随时间过时。
 
+### Profile（2026-11-29 网页端）
+- Bio 由旧值 `a designer.` 更新为 `Developer focused on web apps, WordPress tooling and practical utilities.`。
+- 确认 `sutchan/sutchan` 为 Public，Profile README 与 4 张动态统计卡片在主页正常渲染。
+
 ### Changed
 - 定位措辞由"全栈 / 前端开发"调整为更中性的"开发者，专注 Web 应用、WordPress 生态与实用工具集"。
 
