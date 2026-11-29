@@ -68,6 +68,24 @@
 
 </div>
 
+## ⭐ Top Projects
+
+<div align="center">
+
+<a href="https://github.com/sutchan/Windows-Cleaner-Tools">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sutchan&repo=Windows-Cleaner-Tools&hide_border=true" alt="Windows-Cleaner-Tools" />
+</a>
+&nbsp;
+<a href="https://github.com/sutchan/DNS_Shield">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sutchan&repo=DNS_Shield&hide_border=true" alt="DNS_Shield" />
+</a>
+&nbsp;
+<a href="https://github.com/sutchan/Syncthing_Ignore_Patterns">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sutchan&repo=Syncthing_Ignore_Patterns&hide_border=true" alt="Syncthing_Ignore_Patterns" />
+</a>
+
+</div>
+
 ---
 
 <sub>© 2026 Sut · Built with Focus on Clean, Useful Tooling</sub>
