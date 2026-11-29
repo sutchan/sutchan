@@ -34,4 +34,7 @@ npm-debug.log*
 .DS_Store
 Thumbs.db
 
+# ---- 内部审计台账（不随公开名片仓库对外） ----
+.audit-backup/
+
 # 说明：锁文件（package-lock.json / bun.lock / Cargo.lock 等）保留入库，不在此忽略。
