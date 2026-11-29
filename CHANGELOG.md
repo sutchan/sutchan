@@ -10,6 +10,8 @@
 - 建立任务台账 `docs/tasks.md` 与归档 `docs/tasks-done.md`。
 - README 规范化模块：关于我要点、生态工具分类、代表作表格、更多项目入口、页脚署名。
 - 新增一组可选 GitHub 统计卡片（仓库统计 + 语言占比，github-readme-stats 动态生成，可整段删除）。
+- 顶部真实数据徽章（公开仓库、累计 Star、注册年份）；统计区补充连续提交卡与贡献活动图。
+- 代表作纳入三个高星公开仓库：Windows-Cleaner-Tools、Syncthing_Ignore_Patterns、MiAppClean。
 
 ### Changed
 - 定位措辞由"全栈 / 前端开发"调整为更中性的"开发者，专注 Web 应用、WordPress 生态与实用工具集"。
