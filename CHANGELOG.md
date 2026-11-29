@@ -16,6 +16,11 @@
 ### Removed
 - 移除顶部静态数值徽章（仓库 / Star / 年份），改为纯动态统计卡片，避免数字随时间过时。
 
+### Repository Hygiene（2026-11-29 批量回填）
+- 为可写公开原创仓库补齐 GitHub topics，按用途归类：广告过滤 / DNS / hosts、Windows 系统工具、Web 应用与交互工具、WordPress 生态、NAS / 路由器、安卓 / 小米设备精简、AI Agent 技能等。
+- Profile 仓库 `sutchan` 补充身份类标签：`profile`、`readme`、`developer`、`portfolio`。
+- 复核账号仓库口径：共 111（公开 43、私有 68、fork 6）；可写仓描述与 topics 缺口清零，受限 / 空仓 / 私有 / fork 列入待人工处理清单。
+
 ### Profile（2026-11-29 网页端）
 - Bio 由旧值 `a designer.` 更新为 `Developer focused on web apps, WordPress tooling and practical utilities.`。
 - 确认 `sutchan/sutchan` 为 Public，Profile README 与 4 张动态统计卡片在主页正常渲染。
