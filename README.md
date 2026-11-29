@@ -52,13 +52,25 @@
 
 > 第三方动态生成卡片；如不需要可整段删除。
 
-![Sut's GitHub stats](https://github-readme-stats.vercel.app/api?username=sutchan&show_icons=true&hide_border=true&count_private=false)
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sutchan&layout=compact&hide_border=true&langs_count=8)
+<a href="https://github.com/sutchan">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=sutchan&show_icons=true&hide_border=true&count_private=false&card_width=380" alt="Sut's GitHub stats" />
+</a>
+&nbsp;
+<a href="https://github.com/sutchan?tab=repositories">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sutchan&layout=compact&hide_border=true&langs_count=8&card_width=380" alt="Top Languages" />
+</a>
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=sutchan&hide_border=true)
+<a href="https://github.com/sutchan?tab=streak">
+  <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=sutchan&hide_border=true" alt="GitHub Streak" />
+</a>
 
-![Contribution Activity](https://github-readme-activity-graph.vercel.app/graph?username=sutchan&hide_border=true&area=true)
+<a href="https://github.com/sutchan?tab=activity">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sutchan&hide_border=true&area=true" alt="Contribution Activity" />
+</a>
+
+</div>
 
 ---
 
