@@ -13,6 +13,9 @@
 - 顶部真实数据徽章（公开仓库、累计 Star、注册年份）；统计区补充连续提交卡与贡献活动图。
 - 代表作纳入三个高星公开仓库：Windows-Cleaner-Tools、Syncthing_Ignore_Patterns、MiAppClean。
 
+### Removed
+- 移除顶部静态数值徽章（仓库 / Star / 年份），改为纯动态统计卡片，避免数字随时间过时。
+
 ### Changed
 - 定位措辞由"全栈 / 前端开发"调整为更中性的"开发者，专注 Web 应用、WordPress 生态与实用工具集"。
 

@@ -2,10 +2,6 @@
 
 > 深圳 · 开发者，专注 Web 应用、WordPress 生态与实用工具集。
 
-![Public Repos](https://img.shields.io/badge/repositories-31-2ea44f?style=flat-square)
-![Total Stars](https://img.shields.io/badge/stars-95-2ea44f?style=flat-square)
-![Joined](https://img.shields.io/badge/joined-2013-2ea44f?style=flat-square)
-
 - 🌱 持续打磨前后端工具、交互应用与设备/网络类小工具
 - 🔧 关注 AI 辅助开发、知识库与工作流自动化
 - 📍 基于深圳，可远程协作
@@ -71,6 +67,6 @@
 <!--
   说明：本仓库为 GitHub 个人主页名片（Profile README）。
   - 仓库名需与用户名一致：sutchan/sutchan；置于默认分支根目录。
-  - 徽章与统计卡片由第三方服务动态生成，数据读取账号公开仓库；数值随时间变化，必要时手动更新徽章。
+  - 统计卡片由第三方服务动态生成，数据实时读取账号公开仓库；不使用静态数值徽章，避免数字过时。
   - 对外链接、联系方式请按实际情况补充；公开前确认不含敏感信息。
 -->
