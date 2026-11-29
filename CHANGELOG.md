@@ -8,6 +8,11 @@
 - 初始化 Profile README：个人简介、技术栈、项目方向与代表作清单。
 - 补充基础 `.gitignore`（依赖、构建产物、环境变量、IDE 目录；锁文件保留入库）。
 - 建立任务台账 `docs/tasks.md` 与归档 `docs/tasks-done.md`。
+- README 规范化模块：关于我要点、生态工具分类、代表作表格、更多项目入口、页脚署名。
+- 新增一组可选 GitHub 统计卡片（仓库统计 + 语言占比，github-readme-stats 动态生成，可整段删除）。
+
+### Changed
+- 定位措辞由"全栈 / 前端开发"调整为更中性的"开发者，专注 Web 应用、WordPress 生态与实用工具集"。
 
 ### Reviewed（2026-11-29 复核）
 - 账号共 110 个仓库：私有 68、公开 42、fork 6。

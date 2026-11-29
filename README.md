@@ -1,23 +1,32 @@
 # 👋 Hi, I'm Sut
 
-> 深圳 · 全栈 / 前端开发，专注 Web 应用、WordPress 生态与实用工具集。
+> 深圳 · 开发者，专注 Web 应用、WordPress 生态与实用工具集。
+
+- 🌱 持续打磨前后端工具、交互应用与设备/网络类小工具
+- 🔧 关注 AI 辅助开发、知识库与工作流自动化
+- 📍 基于深圳，可远程协作
+
+---
 
 ## 🧰 Tech Stack
 
 **Frontend**
+
 `TypeScript` · `JavaScript` · `Vue` · `HTML / CSS` · `Next.js` · `Tailwind CSS` · `PWA`
 
 **Backend & Tooling**
+
 `Python` · `Go` · `PHP` · `Rust` · `Dart` · `PowerShell` · `Batch` · `Lua`
 
-**Other**
+**Ecosystem & Tools**
+
 `WordPress 插件 / 主题` · `微信小程序` · `DNS / hosts 规则` · `NAS / 路由器` · `ADB / 设备精简` · `AI Agent / Skills`
 
 ## 🚀 What I Build
 
 - **Web 应用与交互工具**：汉字学习、色觉筛查、硬件排行榜、音频可视化等前后端项目。
 - **WordPress 生态**：后台美化插件、3D 模型查看插件、Headless CMS 站点与主题。
-- **网络与广告过滤**：DNS / dnsmasq / AdGuard 规则库，路由器级屏蔽电视盒子、手机广告。
+- **网络与广告过滤**：DNS / dnsmasq / AdGuard 规则库，路由器级屏蔽设备端常见广告与跟踪。
 - **系统与设备工具**：Windows 清理 / 迁移 / 代理工具、NAS 风扇温控、安卓 / 小米设备精简脚本。
 - **AI 辅助开发**：Agent Skills 目录、编码助手配置与工作流优化。
 
@@ -36,10 +45,21 @@
 
 - 公开项目集合：https://github.com/sutchan?tab=repositories
 
+## 📊 Stats
+
+> 第三方动态生成卡片；如不需要可整段删除。
+
+![Sut's GitHub stats](https://github-readme-stats.vercel.app/api?username=sutchan&show_icons=true&theme=default&hide_border=true&count_private=false)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sutchan&layout=compact&hide_border=true&langs_count=8)
+
 ---
+
+<sub>© 2026 Sut · Built with Focus on Clean, Useful Tooling</sub>
 
 <!--
   说明：本仓库为 GitHub 个人主页名片（Profile README）。
-  仓库名需与用户名一致：sutchan/sutchan。
-  下方统计卡片为第三方动态生成，可按需保留或删除；占位链接请按实际情况补充。
+  - 仓库名需与用户名一致：sutchan/sutchan；置于默认分支根目录。
+  - 统计卡片由 github-readme-stats 第三方服务生成，数据实时读取账号公开仓库。
+  - 对外链接、联系方式请按实际情况补充；公开前确认不含敏感信息。
 -->
