@@ -50,21 +50,19 @@
 
 ## 📊 Stats
 
-> 第三方动态生成卡片；如不需要可整段删除。
-
 <div align="center">
 
 <a href="https://github.com/sutchan">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=sutchan&show_icons=true&hide_border=true&count_private=false&card_width=380" alt="Sut's GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sutchan&show_icons=true&hide_border=true&count_private=false&card_width=437" alt="Sut's GitHub stats" />
 </a>
 &nbsp;
 <a href="https://github.com/sutchan?tab=repositories">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sutchan&layout=compact&hide_border=true&langs_count=8&card_width=380" alt="Top Languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sutchan&layout=compact&hide_border=true&langs_count=8&card_width=426" alt="Top Languages" />
 </a>
 
 <br />
 
-<a href="https://github.com/sutchan?tab=streak">
+<a href="https://github.com/sutchan">
   <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=sutchan&hide_border=true" alt="GitHub Streak" />
 </a>
 
@@ -73,10 +71,3 @@
 ---
 
 <sub>© 2026 Sut · Built with Focus on Clean, Useful Tooling</sub>
-
-<!--
-  说明：本仓库为 GitHub 个人主页名片（Profile README）。
-  - 仓库名需与用户名一致：sutchan/sutchan；置于默认分支根目录。
-  - 统计卡片由第三方服务动态生成，数据实时读取账号公开仓库；不使用静态数值徽章，避免数字过时。
-  - 对外链接、联系方式请按实际情况补充；公开前确认不含敏感信息。
--->
