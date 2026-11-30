@@ -12,6 +12,7 @@
 - README 规范化模块：关于我要点、生态工具分类、代表作表格、更多项目入口、页脚署名。
 - 新增动态统计卡片：仓库统计、语言占比、连续提交三卡，数据实时读取账号公开仓库。
 - 代表作纳入三个高星公开仓库：Windows-Cleaner-Tools、Syncthing_Ignore_Patterns、MiAppClean。
+- 代表作补充 `asus-fanctl`（NAS 风扇温控）与 `SutWxApp`（WordPress + 微信小程序），补齐 What I Build 中 WordPress / NAS 方向的对外样例。
 
 ### Changed
 
@@ -20,6 +21,7 @@
 - Repository Hygiene（2026-11-29 批量回填）：为可写公开原创仓库补齐 GitHub topics，按用途归类为广告过滤 / DNS / hosts、Windows 系统工具、Web 应用、WordPress 生态、NAS / 路由器、安卓 / 小米设备精简、AI Agent 技能等；Profile 仓库补充 `profile`、`readme`、`developer`、`portfolio` 标签。
 - Profile（2026-11-29 网页端）：Bio 由 `a designer.` 更新为 `Developer focused on web apps, WordPress tooling and practical utilities.`；确认 `sutchan/sutchan` 为 Public，README 与动态统计卡片正常渲染。
 - 账号仓库口径复核（2026-11-29）：共 111（公开 43、私有 68、fork 6）；可写公开仓库描述与 topics 缺口清零，受限 / 空仓 / 私有 / fork 列入待人工处理清单。
+- 统计区语言占比卡加入 `hide=html,css`，屏蔽标记语言噪声，突出实际编程语言。
 
 ### Removed
 

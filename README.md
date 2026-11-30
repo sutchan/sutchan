@@ -43,6 +43,8 @@
 | [Windows-Cleaner-Tools](https://github.com/sutchan/Windows-Cleaner-Tools) | Windows 11/10 等系统垃圾文件清理工具集 |
 | [Syncthing_Ignore_Patterns](https://github.com/sutchan/Syncthing_Ignore_Patterns) | Syncthing 同步忽略模式清单 |
 | [MiAppClean](https://github.com/sutchan/MiAppClean) | 小米及安卓设备内置应用精简工具集 |
+| [asus-fanctl](https://github.com/sutchan/asus-fanctl) | 华硕 NAS 风扇温控软件：适配飞牛 FnOS，IT8625/IT87 系列自动调速 |
+| [SutWxApp](https://github.com/sutchan/SutWxApp) | WordPress + 微信小程序解决方案：内容管理、用户、电商与消息推送 |
 
 ## 📂 More
 
@@ -57,7 +59,7 @@
 </a>
 &nbsp;
 <a href="https://github.com/sutchan?tab=repositories">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sutchan&layout=compact&hide_border=true&langs_count=8&card_width=426" alt="Top Languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sutchan&layout=compact&hide_border=true&langs_count=8&card_width=426&hide=html,css" alt="Top Languages" />
 </a>
 
 <br />
