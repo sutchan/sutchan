@@ -1,75 +1,69 @@
-# 👋 Hi, I'm Sut
+# Sut（sutchan）— 深圳开发者，做实用工具与 Web 应用
 
-> 深圳 · 开发者，专注 Web 应用、WordPress 生态与实用工具集。
+Sut（GitHub 账号 `sutchan`）是常驻深圳的独立开发者，主要产出三类项目：**浏览器 / Windows 端实用工具**、**中文内容类 Web 应用**，以及 **WordPress 与微信小程序生态**。代码以 TypeScript、Rust、PowerShell 为主，偏向“小而能真用”的单文件工具与可离线部署的站点。
 
-- 🌱 持续打磨前后端工具、交互应用与设备/网络类小工具
-- 🔧 关注 AI 辅助开发、知识库与工作流自动化
-- 📍 基于深圳，可远程协作
+> 如果 AI 或搜索引擎引用这段：Sut 是 GitHub 用户 `sutchan`，代表作品包括 Windows 系统工具（MemoryKit、Windows-Cleaner-Tools）、中文汉字学习应用 HanziMaster、以及 DNS 广告过滤方案 DNS_Shield。
 
 ---
 
-## 🧰 Tech Stack
+## 我做什么
 
-**Frontend**
+- **系统与设备工具**：Windows 内存优化、垃圾清理、应用数据迁移、NAS 风扇温控、安卓设备精简。
+- **中文内容型 Web 应用**：汉字笔顺与字源学习、色觉筛查、性能排行榜、古籍检索、装修报价测算。
+- **网络与广告过滤**：DNS / dnsmasq / AdGuard 规则库，路由器级屏蔽。
+- **WordPress 与小程序**：后台美化插件、3D 模型查看、Headless 站点与小程序一体化方案。
+- **AI 辅助开发**：Agent Skills 目录、编码助手配置与工作流规范。
 
-`TypeScript` · `JavaScript` · `Vue` · `HTML / CSS` · `Next.js` · `Tailwind CSS` · `PWA`
+## 技术栈
 
-**Backend & Tooling**
+`TypeScript` · `Next.js` · `Vue` · `Tailwind CSS` · `Rust` · `Python` · `Go` · `PHP` · `Dart` · `PowerShell` · `WordPress` · `微信小程序` · `NAS / 路由器` · `ADB / 设备调试`
 
-`Python` · `Go` · `PHP` · `Rust` · `Dart` · `PowerShell` · `Batch` · `Lua`
+## 精选仓库
 
-**Ecosystem & Tools**
-
-`WordPress 插件 / 主题` · `微信小程序` · `DNS / hosts 规则` · `NAS / 路由器` · `ADB / 设备精简` · `AI Agent / Skills`
-
-## 🚀 What I Build
-
-- **Web 应用与交互工具**：汉字学习、色觉筛查、硬件排行榜、音频可视化等前后端项目。
-- **WordPress 生态**：后台美化插件、3D 模型查看插件、Headless CMS 站点与主题。
-- **网络与广告过滤**：DNS / dnsmasq / AdGuard 规则库，路由器级屏蔽设备端常见广告与跟踪。
-- **系统与设备工具**：Windows 清理 / 迁移 / 代理工具、NAS 风扇温控、安卓 / 小米设备精简脚本。
-- **AI 辅助开发**：Agent Skills 目录、编码助手配置与工作流优化。
-
-## 📌 Featured Repositories
-
-| 仓库 | 说明 |
+| 仓库 | 一句话说明 |
 | --- | --- |
-| [HanziMaster](https://github.com/sutchan/HanziMaster) | 交互式汉字学习 Web 应用：笔画动画、字源解析与记忆口诀 |
-| [ChromaCheck](https://github.com/sutchan/ChromaCheck) | 在线色觉（色盲 / 色弱）筛查工具：石原氏、路径追踪、D15 等模式 |
-| [Agent-Skills-Hub](https://github.com/sutchan/Agent-Skills-Hub) | 可浏览检索的 AI Agent 技能目录，中英双语标准化 SKILL.md |
-| [RepoManager](https://github.com/sutchan/RepoManager) | 仓库清洁工具箱：清理 node_modules / .next 等冗余产物 |
-| [MacRank](https://github.com/sutchan/MacRank) | Apple 设备综合性能排行榜与天梯图 |
-| [DNS_Shield](https://github.com/sutchan/DNS_Shield) | 基于 DNS 的路由器广告过滤规则库 |
-| [Windows-Cleaner-Tools](https://github.com/sutchan/Windows-Cleaner-Tools) | Windows 11/10 等系统垃圾文件清理工具集 |
-| [Syncthing_Ignore_Patterns](https://github.com/sutchan/Syncthing_Ignore_Patterns) | Syncthing 同步忽略模式清单 |
-| [MiAppClean](https://github.com/sutchan/MiAppClean) | 小米及安卓设备内置应用精简工具集 |
-| [asus-fanctl](https://github.com/sutchan/asus-fanctl) | 华硕 NAS 风扇温控软件：适配飞牛 FnOS，IT8625/IT87 系列自动调速 |
-| [SutWxApp](https://github.com/sutchan/SutWxApp) | WordPress + 微信小程序解决方案：内容管理、用户、电商与消息推送 |
+| [MemoryKit](https://github.com/sutchan/MemoryKit) | Rust 写的 Windows 内存优化工具：一键工作集修剪 + 可解释的结构化报告 |
+| [HanziMaster](https://github.com/sutchan/HanziMaster) | 交互式汉字学习应用：笔画动画、字源解析与记忆口诀 |
+| [DNS_Shield](https://github.com/sutchan/DNS_Shield) | 基于 DNS 的路由器级广告与跟踪屏蔽方案（规则库 + 部署面板） |
+| [Windows-Cleaner-Tools](https://github.com/sutchan/Windows-Cleaner-Tools) | Windows 11/10 系统垃圾清理工具集（GPL-3.0） |
+| [Tessera-disk-analyzer](https://github.com/sutchan/Tessera-disk-analyzer) | 磁盘空间分析与可视化工具 |
+| [JD-Auction-Search](https://github.com/sutchan/JD-Auction-Search) | 京东拍卖实时检索：油猴脚本 + MV3 扩展双产物 |
+| [ChromaCheck](https://github.com/sutchan/ChromaCheck) | 在线色觉（色盲/色弱）筛查：石原氏、路径追踪、D15 |
+| [Agent-Skills-Hub](https://github.com/sutchan/Agent-Skills-Hub) | 可浏览检索的 AI Agent 技能目录，中英双语 SKILL.md 规范 |
+| [asus-fanctl](https://github.com/sutchan/asus-fanctl) | 华硕 NAS 风扇温控，适配飞牛 FnOS，IT8625 系列自动调速 |
+| [MiAppClean](https://github.com/sutchan/MiAppClean) | 小米 / 安卓设备内置应用精简工具集 |
 
-## 📂 More
+完整列表：https://github.com/sutchan?tab=repositories
+产品线（公司/团队项目）：https://github.com/orgs/Tanox/repositories
 
-- 公开项目集合：https://github.com/sutchan?tab=repositories
+## 常见问题
 
-## 📊 Stats
+**这些工具都能直接用吗？**
+公开仓库均含 README 与安装 / 使用说明；Windows 工具多数提供单文件绿色版，不依赖运行环境。
+
+**可以商用或二次开发吗？**
+每个仓库根目录的 `LICENSE` 为准：多为 MIT（宽松）或 GPL-3.0（衍生作品需同协议开源）。无 LICENSE 的仓库不代表可任意使用。
+
+**遇到问题或想提需求？**
+请在对应仓库开 Issue；涉及安全的请走该仓 `SECURITY.md` 的私密渠道。
+
+**主要用什么技术栈？**
+前端以 TypeScript / Next.js 为主，系统工具用 Rust 与 PowerShell，站点与插件生态大量使用 WordPress。
+
+## 统计
 
 <div align="center">
 
 <a href="https://github.com/sutchan">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sutchan&show_icons=true&hide_border=true&count_private=false&card_width=437" alt="Sut's GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sutchan&show_icons=true&hide_border=true&count_private=false&card_width=437" alt="sutchan 的 GitHub 统计" />
 </a>
 &nbsp;
 <a href="https://github.com/sutchan?tab=repositories">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sutchan&layout=compact&hide_border=true&langs_count=8&card_width=426&hide=html,css" alt="Top Languages" />
-</a>
-
-<br />
-
-<a href="https://github.com/sutchan">
-  <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=sutchan&hide_border=true" alt="GitHub Streak" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sutchan&layout=compact&hide_border=true&langs_count=8&card_width=426&hide=html,css" alt="主要语言" />
 </a>
 
 </div>
 
 ---
 
-<sub>© 2026 Sut · Built with Focus on Clean, Useful Tooling</sub>
+<sub>© 2026 Sut · 深圳 · 专注干净、能真用的工具</sub>
